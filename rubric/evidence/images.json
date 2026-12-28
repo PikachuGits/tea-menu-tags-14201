@@ -1,0 +1,294 @@
+{
+  "wide-initial.png": {
+    "rgba": "1c043e4428a00b5b8057b117d883deba72483044029ccbb887eae1607dd7c5d3",
+    "base": null
+  },
+  "wide-heat.png": {
+    "rgba": "1d5956dc03cb89b2a63c6fbda50cf90f17cd90a6584001ea0d94de836d367046",
+    "base": null
+  },
+  "wide-draft.png": {
+    "rgba": "31fea732de2f08f85068364b5acae07cb171306e4980ec044a8c24733fbfedb5",
+    "base": "wide-initial.png"
+  },
+  "wide-apply.png": {
+    "rgba": "edb6c96fdcb7040e6e014d05d2d4a7385cecb6d79f51d7258cb90c494fb8c661",
+    "base": null
+  },
+  "wide-restored.png": {
+    "rgba": "ee4ddea2b549cf76921e6fb30f6a4e8f6e2d54a8eb14fc5ec57279a51df6dbb0",
+    "base": null
+  },
+  "wide-pick-1.png": {
+    "rgba": "199c6727f7899083782aa5926a4e37aac7ef4d9852bb71840a3bf417e9ce8e39",
+    "base": "wide-initial.png"
+  },
+  "wide-pick-7.png": {
+    "rgba": "83057d488846e5123da6a306f0d40c2bddc8c4ae270df70347b7068fd0f8884a",
+    "base": "wide-initial.png"
+  },
+  "wide-pick-3.png": {
+    "rgba": "f913b3591200239a2dc86487fb0a327cb1a886da6d75cd95ccd48a350eabf405",
+    "base": "wide-initial.png"
+  },
+  "wide-pick-4.png": {
+    "rgba": "67f5e3bdc17f85c4cb5345752b28a71e654fc9d588a14a82b4afd722531b9be4",
+    "base": "wide-initial.png"
+  },
+  "wide-pick-6.png": {
+    "rgba": "d17271fd8866c595708f6bffd729b773ddf8a383b08abbe5b44431853054beeb",
+    "base": "wide-initial.png"
+  },
+  "wide-pick-2.png": {
+    "rgba": "7f9e0628f253a2c4568795b222f76e0d88e251b0d1394a8b833e2bdb97b65231",
+    "base": "wide-initial.png"
+  },
+  "wide-pick-5.png": {
+    "rgba": "8606e6e6099a866d7b28902b9f40aebcba2aa3dc06e4552da2d01d9f2a25175c",
+    "base": "wide-initial.png"
+  },
+  "wide-empty.png": {
+    "rgba": "a2102744e064c0b5461119bc9fea3a82890425623236cb9a83b2e06d29a50618",
+    "base": null
+  },
+  "wide-low.png": {
+    "rgba": "44698fc20e70fe3d1f7e7d2446dd9c4fb4891bda9c717e3f2f9b5fc9f75465bc",
+    "base": "wide-initial.png"
+  },
+  "wide-high.png": {
+    "rgba": "0c3a22b871e18f1463e64e5d8d66f3e9094335fffeb3aa0e6a68804ae7c31da1",
+    "base": "wide-initial.png"
+  },
+  "wide-fraction.png": {
+    "rgba": "df9e677bd29220841c0b75053a4e7672c23c76620a0dcaf493705f9cd3ce255a",
+    "base": "wide-initial.png"
+  },
+  "wide-text.png": {
+    "rgba": "f77b65f093261ad4825527d31c44adb30a06cdbefe56bd22301a21cb2413f298",
+    "base": "wide-initial.png"
+  },
+  "wide-sci.png": {
+    "rgba": "9f77f168ed9441636b23cd06bee0e2906eca4536b9bf7362172723cc8595bb13",
+    "base": "wide-initial.png"
+  },
+  "wide-negative.png": {
+    "rgba": "de1819d0a300f624961b0e995ca2f2bf4040fb03ec50e661464f86cb0722ee50",
+    "base": "wide-initial.png"
+  },
+  "wide-enter.png": {
+    "rgba": "2e665b907e4c8044975e6be2996acc515405adc6134a6d5d0ee27cfa679fbec9",
+    "base": "wide-initial.png"
+  },
+  "wide-added.png": {
+    "rgba": "301d64055258c31a688bbd3c8f0ba38d8257f0f2306ce4a1f32fd82bf164e1f9",
+    "base": null
+  },
+  "wide-twice.png": {
+    "rgba": "ac1b9910ef7a7a50f2c4392cd44e3b48e5d92b769d21b333b1a1b15003865815",
+    "base": "wide-initial.png"
+  },
+  "wide-basket.png": {
+    "rgba": "4826074b036dc2a4078167716aa596c475ed5d4ede85186deb86f8ad7aa82921",
+    "base": null
+  },
+  "wide-clear.png": {
+    "rgba": "9759d8d519d0a3c1993619b23f20b5b9ea77e2f8024726436b698e5c3735e838",
+    "base": "wide-initial.png"
+  },
+  "wide-rapid.png": {
+    "rgba": "fcb44fbfdea1796cb65e19153813a3ee963a6984ea05b0ae080e4c48b00c1671",
+    "base": "wide-initial.png"
+  },
+  "wide-stable.png": {
+    "rgba": "fa2cbecfe65c60fe70f6607408a95dd1c02c18c9480b9d5ac708ad472ddb8bb2",
+    "base": "wide-initial.png"
+  },
+  "wide-clear-invalid.png": {
+    "rgba": "f35c5ff94a113825b2ff4a4c4b13920b086ad371b4af84a2ecab1b61536bd0a7",
+    "base": "wide-initial.png"
+  },
+  "wide-bad-missing.png": {
+    "rgba": "ed96e7b518c2b9ea162d55f9a87496a2bd583ebcc63a3bff1b7ed4dc5a470d73",
+    "base": "wide-initial.png"
+  },
+  "wide-bad-string.png": {
+    "rgba": "aa3f191b355f860ccfeb5b1cc3544a55e5e3f6c07151b4b442f807fdb53c566e",
+    "base": "wide-initial.png"
+  },
+  "wide-bad-short.png": {
+    "rgba": "920b09ad01401ac6f77f984eff0604f8128ee3cac63ccb6cab16bbd64293ee3d",
+    "base": "wide-initial.png"
+  },
+  "wide-bad-origin.png": {
+    "rgba": "f0280374608a6e5d51624514fc79bededaf95c0ef1133779586f19500008a559",
+    "base": null
+  },
+  "wide-bad-amount.png": {
+    "rgba": "6e83452e5099b99f6ef5f301b46153ada97c26d24ab4b10e62fe0c82db8c8d3d",
+    "base": "wide-initial.png"
+  },
+  "wide-bad-broken.png": {
+    "rgba": "a8ed465b03138e3a8abd887bca0da1d846bf362f748b2a177f29d5624a2a81ed",
+    "base": "wide-initial.png"
+  },
+  "phone-initial.png": {
+    "rgba": "742ba4a671147c4ffc8683cca0c4627d31d9c74a24cd79fa805a6a62943fd93a",
+    "base": null
+  },
+  "phone-heat.png": {
+    "rgba": "0ee378b6ab1fe98abe822e493141a50cdc087d66393f567117a324017dcc31b9",
+    "base": null
+  },
+  "phone-draft.png": {
+    "rgba": "a8bc28added1745c41afe084fea8cf9e39b51812e49908a08973243018000aad",
+    "base": "phone-initial.png"
+  },
+  "phone-apply.png": {
+    "rgba": "5e3fbfcdd3ab1b57c5b502dc9432d53323ad9985c8bfa391aa49b615535f125d",
+    "base": null
+  },
+  "phone-restored.png": {
+    "rgba": "f349c4c6f4b1acc89a8780affbe8b9fe7e32741bbd32e0ed04c7cf8b55a7b8ab",
+    "base": null
+  },
+  "phone-reset-again.png": {
+    "rgba": "00bf782a4bea5a0f2480ce02d2cea556f4e818f58bb3ffdde748f7a6c34560c1",
+    "base": "phone-initial.png"
+  },
+  "phone-pick-1.png": {
+    "rgba": "b1024962d676d3df2584ba290ff5a7bdc7a933663f10b5a207528cc89da012a7",
+    "base": "phone-initial.png"
+  },
+  "phone-pick-7.png": {
+    "rgba": "0d8525996a3cb6b39ec1a9799388f9593e05c50b8ce85a20166d35756141138e",
+    "base": "phone-initial.png"
+  },
+  "phone-pick-3.png": {
+    "rgba": "05b4a519406ed23912f631fc236884565c27eaaa47c4ec0594ee76f5b0591261",
+    "base": "phone-initial.png"
+  },
+  "phone-pick-4.png": {
+    "rgba": "7d52c7e1261f6deec8fff15efba0a379d0995dc5e865d3f65e4ec4f3597e362e",
+    "base": "phone-initial.png"
+  },
+  "phone-pick-6.png": {
+    "rgba": "ac8f7d189111c24906866985885ea73b90e62fd78dc52b63d65d81cea4322376",
+    "base": "phone-initial.png"
+  },
+  "phone-pick-5.png": {
+    "rgba": "205c88efd11b191027efb8a8399dbd38e7355619b102662882d2d7a407637443",
+    "base": "phone-initial.png"
+  },
+  "phone-empty.png": {
+    "rgba": "dcf6c4edb2235d9e17d10f9d85a2471f898c323f169bfe415ea171d164faeb5a",
+    "base": null
+  },
+  "phone-low.png": {
+    "rgba": "f047656fc1853fe42680e07bf306e0b2c53aea8c19ddffdc743506d1704aa8b8",
+    "base": "phone-initial.png"
+  },
+  "phone-high.png": {
+    "rgba": "d33cfd9c5b7ffa2c33e31ace55b016f09b707d4bc6b9114c398fce312698f199",
+    "base": "phone-initial.png"
+  },
+  "phone-fraction.png": {
+    "rgba": "6288a2f24daf4073a003c85c95d5d3f16a588f26abc3aea5d449431ae07b423e",
+    "base": "phone-initial.png"
+  },
+  "phone-text.png": {
+    "rgba": "809b24ccee01fff79022bbcbe128f5de51ff3b88c9f993a1f60884e95c840739",
+    "base": "phone-initial.png"
+  },
+  "phone-sci.png": {
+    "rgba": "3986e685aac72732815e6a6ff2611b6ed2ace64e329fb092a7358fdbd54b16b7",
+    "base": "phone-initial.png"
+  },
+  "phone-negative.png": {
+    "rgba": "ceb2066bd62531ed1f0161809a171b6b0eb20594f2868ead42bd2758297e1352",
+    "base": "phone-initial.png"
+  },
+  "phone-enter.png": {
+    "rgba": "3dc8896104fbe05090f0e2564a63c28ebb4bce5cf9f584f015939340affc6f76",
+    "base": "phone-initial.png"
+  },
+  "phone-added.png": {
+    "rgba": "9d871bb0c4b4c7a6e841593bc97f594d0b50468de13032380ca3abf159d13321",
+    "base": null
+  },
+  "phone-twice.png": {
+    "rgba": "0cd5d74a6d8b02cf92ff4f3b7bbf5a62de4dc018410957f7f091df489bbaae3f",
+    "base": "phone-initial.png"
+  },
+  "phone-basket.png": {
+    "rgba": "c6b75982a2012abb40225aef07ce5175aef939eeccd93e2e837d1f40d2106639",
+    "base": null
+  },
+  "phone-clear.png": {
+    "rgba": "3dfe59e0a82579db47f5b57c7f87cec5b4235291fb71e09a6463feeec43fc45d",
+    "base": "phone-initial.png"
+  },
+  "phone-rapid.png": {
+    "rgba": "d6afb26b66091b8120e3c43861c7dda07125b9f0f25ade13ae78404a5cd43194",
+    "base": "phone-initial.png"
+  },
+  "phone-stable.png": {
+    "rgba": "8bc6e95e592468f7fe4dd2f29fb8ee3344ce97c0ed5647e7cb82ca185681d216",
+    "base": "phone-initial.png"
+  },
+  "phone-bad-missing.png": {
+    "rgba": "65bedc8473f4261a84f7d038e09b5f9c213f4c5714817dcb7cb8c745925a70d1",
+    "base": "phone-initial.png"
+  },
+  "phone-bad-string.png": {
+    "rgba": "02de23171a5f5d998d80586dd2fc19117fa6f494f51e2180c7e5c9cec57454f7",
+    "base": "phone-initial.png"
+  },
+  "phone-bad-short.png": {
+    "rgba": "0d38914aae06e8172574e0ee19b387d4314df66de16687c1a6a5ddd800138766",
+    "base": "phone-initial.png"
+  },
+  "phone-bad-origin.png": {
+    "rgba": "df69345070fe6bdba5181cc02d4def76fd742ebd9197f5e49fb0251112bd013b",
+    "base": null
+  },
+  "phone-bad-amount.png": {
+    "rgba": "289d048730389c8ba6f099e0344a13012650fb327b8790681bfd313bbf31c74f",
+    "base": "phone-initial.png"
+  },
+  "phone-bad-broken.png": {
+    "rgba": "00ffc48b7b494a4077e27f47c1d3f0af3abc0e357ad049758d8e76f60f42379d",
+    "base": "phone-initial.png"
+  },
+  "wide-mask.png": {
+    "rgba": "38487874c13c47545fccbe6b8a723047ad91029522c4b528790df52e7d40ee1e",
+    "base": null
+  },
+  "phone-mask.png": {
+    "rgba": "49299e5cb7d04c94a2c9596c99e2f9492826590c9213f592019d8204730d229d",
+    "base": null
+  },
+  "wide-fault-initial.png": {
+    "rgba": "1c043e4428a00b5b8057b117d883deba72483044029ccbb887eae1607dd7c5d3",
+    "base": "wide-initial.png"
+  },
+  "wide-fault-apply.png": {
+    "rgba": "4dc780ab2e3d74198830605e76682015db8b65e72fbd39f0a4cf44e26b1bb8f5",
+    "base": null
+  },
+  "wide-fault-tag-initial.png": {
+    "rgba": "1c043e4428a00b5b8057b117d883deba72483044029ccbb887eae1607dd7c5d3",
+    "base": "wide-initial.png"
+  },
+  "wide-fault-tag-apply.png": {
+    "rgba": "875bfe04a95a81916cc1f0cf1226a31ca56f7c141c0fe71d4c4fe2b654474c67",
+    "base": null
+  },
+  "wide-preview.png": {
+    "rgba": "edb6c96fdcb7040e6e014d05d2d4a7385cecb6d79f51d7258cb90c494fb8c661",
+    "base": null
+  },
+  "phone-preview.png": {
+    "rgba": "5e3fbfcdd3ab1b57c5b502dc9432d53323ad9985c8bfa391aa49b615535f125d",
+    "base": null
+  }
+}

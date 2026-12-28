@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f3e9">
+  <title>山中茶单 · 栖山茶舍</title>
+  <link rel="icon" href="./assets/ridge.svg">
+  <link rel="stylesheet" href="./tea.css">
+  <script type="module" src="./tea.js"></script>
+</head>
+<body>
+  <header>
+    <img src="./assets/ridge.svg" alt="" class="brand">
+    <div class="wordmark">栖山茶舍<small>QISHAN TEA HOUSE</small></div>
+    <button type="button" id="basket" aria-haspopup="dialog" disabled>
+      <img src="./assets/basket.svg" alt="">茶篮<span id="count">0</span>
+    </button>
+  </header>
+  <main>
+    <div class="hero">
+      <h1>山中茶单<img src="./assets/seal.svg" alt=""></h1>
+      <p>一席一壶，循香择饮。</p>
+      <img class="landscape" src="./assets/landscape.svg" alt="">
+    </div>
+    <p role="alert" id="fatal" hidden></p>
+    <div id="experience" hidden>
+      <div class="spread">
+        <section id="menu" aria-label="茶目表">
+          <div class="row head" aria-hidden="true">
+            <span>序</span><span>茶名</span><span>茶类</span><span>壶价 / 元</span>
+          </div>
+          <ol id="list"></ol>
+        </section>
+        <section class="card" aria-live="polite" aria-label="本席所选">
+          <p id="selected"></p>
+          <img class="branch" src="./assets/camellia.svg" alt="">
+          <h2 id="name"></h2>
+          <strong id="price"></strong>
+          <p class="where"><img src="./assets/pin.svg" alt=""><span id="origin"></span></p>
+          <p id="note"></p>
+          <button id="add" type="button"><img src="./assets/plus.svg" alt=""><span>加入茶篮</span></button>
+        </section>
+      </div>
+      <form id="position" novalidate>
+        <div class="edit">
+          <label for="x">选中条目序号</label>
+          <input id="x" name="x" inputmode="numeric" autocomplete="off" aria-describedby="error">
+          <button type="submit" id="apply">确认</button>
+          <button type="button" id="reset"><img src="./assets/reset.svg" alt="">重置</button>
+        </div>
+        <div class="readout">
+          <img src="./assets/target.svg" alt="">
+          <label for="y">价签中心纵坐标</label>
+          <output id="y" for="x"></output><span>px</span>
+        </div>
+        <p id="error" role="alert"></p>
+      </form>
+      <footer>原点 · 茶目表左上角</footer>
+    </div>
+  </main>
+  <dialog aria-labelledby="basket-title">
+    <form method="dialog">
+      <h2 id="basket-title">茶篮</h2>
+      <p>仅在本页保存</p>
+      <ul id="items"></ul>
+      <p id="total"></p>
+      <button>继续选茶</button>
+    </form>
+  </dialog>
+  <template id="entry">
+    <li class="row">
+      <span class="no"></span>
+      <span class="tea"></span>
+      <span class="type"></span>
+      <button class="tag" type="button" aria-pressed="false">
+        <img src="./assets/tick.svg" alt=""><span></span>
+      </button>
+    </li>
+  </template>
+</body>
+</html>

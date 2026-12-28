@@ -1,0 +1,162 @@
+@font-face{font-family:serifhan;src:url('./assets/serif-han.woff2');font-weight:600;ascent-override:90%;descent-override:10%;line-gap-override:0%}
+@font-face{font-family:seriflatin;src:url('./assets/serif-latin.woff2');font-weight:600;ascent-override:90%;descent-override:10%;line-gap-override:0%}
+@font-face{font-family:sanshan;src:url('./assets/sans-han.woff2');font-weight:400;ascent-override:90%;descent-override:10%;line-gap-override:0%}
+@font-face{font-family:sanslatin;src:url('./assets/sans-latin.woff2');font-weight:400;ascent-override:90%;descent-override:10%;line-gap-override:0%}
+:root {
+  --ink:#183f35; --sub:#53675a; --gold:#8d6739; --paper:#f6f3e9;
+  --line:#cfcab6; --cream:#fffdf5; --butter:#efdeb5;
+  --song:seriflatin,serifhan,serif; --hei:sanslatin,sanshan,sans-serif;
+  font:400 16px/1.5 var(--hei);
+  background:var(--paper); color:var(--ink);
+}
+* { box-sizing:border-box }
+body { width:min(1080px,100% - 32px); margin:auto }
+h1,h2,p,ol,ul { padding:0; margin:0 }
+ul,ol { list-style:none }
+button,input { font:inherit; cursor:pointer; padding:0; color:inherit; background:none; border:none; border-radius:3px }
+button { display:flex; align-items:center; justify-content:center }
+button:focus-visible,input:focus { outline:2px solid #ae502c; outline-offset:2px }
+button:active { filter:brightness(.92) }
+img { display:block }
+header { height:85px; display:flex; align-items:center; border-bottom:1px solid var(--line) }
+.wordmark { margin-left:12px; font:600 20px/24px var(--song); letter-spacing:3px; position:relative; top:1px }
+.wordmark small { position:relative; top:1px; display:block; margin:3px 0 0 1px; font:400 9px/16px var(--hei); letter-spacing:1.45px }
+#basket { height:44px; margin-left:auto; gap:9px; font-size:15px; letter-spacing:1px }
+#count { height:22px; min-width:22px; background:var(--ink); color:var(--cream); font:12px/22px var(--hei); padding:0 5px; border-radius:14px; letter-spacing:0; margin-left:5px; margin-right:1px }
+.hero { height:173px; position:relative; isolation:isolate; padding-top:35px }
+h1 { font:600 48px/62px var(--song); letter-spacing:5px; display:flex; align-items:center; gap:15px; width:264px }
+.hero p { margin:13px 0 0 1px; display:flex; align-items:center; gap:14px; font-size:15px; line-height:24px; letter-spacing:2px; color:var(--sub) }
+.hero p::before { content:""; width:36px; height:1px; background:var(--gold) }
+.landscape { position:absolute; right:0; bottom:0; width:min(720px,72%); z-index:-1 }
+
+/* 56 px heading plus seven whole rows. The list itself establishes the origin. */
+.spread { display:grid; grid-template-columns:minmax(0,1fr) 398px; gap:28px }
+#menu { box-shadow:inset 0 1px var(--ink); display:grid; grid-template-rows:56px 1fr }
+.row {
+  display:grid; position:relative; grid-template-columns:80px minmax(0,230px) 80px 1fr 88px;
+  align-items:center; justify-items:center; height:56px; padding-right:24px;
+  color:var(--sub); font-size:14px; line-height:20px;
+}
+.row::after { content:""; position:absolute; bottom:0; width:100%; height:1px; background:var(--line) }
+.row:last-child:not(.head)::after { background:var(--ink) }
+.row.head { height:56px; font-size:13px }
+.row.head :is(:nth-child(2),:nth-child(3)) { letter-spacing:1px }
+.row > :nth-child(2) { justify-self:start; margin-left:8px }
+.row button,.head span:last-child { grid-column:5 }
+.no { font:600 15px/20px var(--song); color:var(--gold) }
+.tea { color:var(--ink); padding-top:1px; font:600 19px/21px var(--song); letter-spacing:1px; overflow-wrap:anywhere }
+.type { position:relative; width:100%; text-align:center }
+.row:not(.head)::before { content:""; grid-column:4; grid-row:1; width:calc(100% - 37px); margin-right:27px; height:1px; background:repeating-linear-gradient(90deg,#bcb7a1 0 2px,transparent 2px 6px) }
+.tag { width:100%; height:34px; border:1px solid #b4b7a0; font:600 17px/22px var(--song); color:var(--ink); gap:6px }
+.tag span { position:relative; top:1px }
+.tag img { display:none; position:relative; right:4px }
+.chosen { background:#e1eadc; box-shadow:inset 3px 0 var(--ink) }
+.chosen .tag,#apply,dialog button { background:var(--ink); color:var(--cream); border-color:var(--ink) }
+.chosen .tag img { display:block }
+.chosen .no { color:var(--ink) }
+
+/* Selected tea. The illustration has no text or event handling. */
+.card { background:#194337; position:relative; color:var(--cream); padding:0 32px; height:448px }
+.card::before { content:""; inset:9px; border:1px solid #577361; position:absolute; pointer-events:none }
+.branch { pointer-events:none; position:absolute; width:285px; right:33px; top:14px }
+#selected { z-index:1; position:absolute; top:30px; color:var(--butter); font-size:14px; line-height:20px; letter-spacing:1px }
+#name { position:absolute; top:219px; font:600 30px/40px var(--song); letter-spacing:2px }
+#name.long { font-size:22px; letter-spacing:1px }
+#price { right:32px; top:219px; position:absolute; font:600 24px/40px var(--song); color:var(--butter) }
+.where { position:absolute; top:266px; color:var(--butter); display:flex; align-items:center; gap:8px; font-size:15px; line-height:24px }
+#note { border-top:1px solid #537161; line-height:24px; top:302px; position:absolute; left:32px; right:32px; padding-top:15px; font-size:15px; letter-spacing:1px }
+#add { position:absolute; height:46px; bottom:32px; left:32px; right:32px; background:var(--butter); color:var(--ink); gap:12px; padding-left:8px; letter-spacing:2px }
+#add.added img { display:none }
+#add.added { background:#d2e3bd }
+
+#position { background:#eee9db; margin-top:28px; position:relative; height:88px; display:flex; align-items:center; padding:0 32px }
+.edit,.readout { display:flex; align-items:center; height:40px }
+.edit { width:560px }
+label { letter-spacing:1px }
+.edit label { width:142px }
+input { border:1px solid #b4b7a0; background:var(--cream); text-align:center; font-size:18px; cursor:text; width:72px; height:40px }
+input[aria-invalid="true"] { border-color:#ab4935 }
+#apply { width:86px; margin-left:12px; height:40px; font-size:15px; letter-spacing:2px }
+#reset { margin-left:27px; height:40px; gap:9px; font-size:15px }
+.readout { color:var(--sub); border-left:1px solid var(--line); padding-left:45px; flex:1 }
+.readout label { margin:0 0 0 14px }
+.readout span { margin:6px 0 0 11px; width:69px }
+#y { margin-left:auto; width:86px; color:var(--ink); font:600 30px/40px var(--song); text-align:right }
+#error { position:absolute; left:174px; bottom:2px; font-size:13px }
+#fatal,#error { color:#983d2a }
+footer { height:84px; display:flex; align-items:center; justify-content:center; gap:18px; color:var(--sub); font-size:12px; letter-spacing:1px }
+footer::before,footer::after { content:""; background:var(--line); width:60px; height:1px }
+dialog { width:min(360px,100% - 32px); padding:26px; background:var(--paper); color:var(--ink); border:1px solid var(--gold) }
+dialog::backdrop { background:#142d25a8 }
+dialog h2 { font:600 26px/44px var(--song) }
+dialog p { color:var(--sub); font-size:14px }
+dialog ul { margin:18px 0 }
+dialog li { border-bottom:1px solid var(--line); padding:8px 0; white-space:pre-wrap }
+#total { font-size:18px; color:var(--ink) }
+dialog button { width:100%; margin-top:20px; height:42px }
+@media (hover:hover) {
+  .tag:hover { border-color:var(--ink); box-shadow:0 0 0 1px var(--ink) }
+  #basket:hover,#reset:hover { color:var(--gold) }
+  #apply:hover,#add:hover { filter:brightness(1.06) }
+}
+@media(max-width:1090px) {
+  .spread { gap:16px }
+  .row { grid-template-columns:48px minmax(152px,1fr) 68px 0 80px; padding-right:12px }
+  .row:not(.head)::before { display:none }
+  .edit { width:50% }
+  .readout { padding-left:20px }
+  .readout span { width:auto }
+}
+@media(max-width:900px) {
+  body { max-width:600px }
+  .spread { grid-template-columns:1fr; gap:12px }
+  header { height:55px }
+  .brand { width:28px }
+  .wordmark { margin-left:8px; font-size:17px; letter-spacing:2px; top:1px }
+  .wordmark small,.hero p,footer { display:none }
+  #basket { font-size:13px; letter-spacing:0; gap:6px }
+  #basket img { width:18px }
+  #count { height:20px; line-height:20px; min-width:20px; margin:0 0 0 6px }
+  .hero { height:73px; padding-top:18px }
+  h1 { width:144px; font-size:26px; line-height:38px; letter-spacing:2px; gap:7px }
+  h1 img { width:15px; height:22px }
+  .landscape { width:min(294px,100% - 128px); max-height:73px }
+  .row { grid-template-columns:46px 1fr 86px 10px 68px; padding-right:10px; font-size:13px }
+  .row > :nth-child(2) { margin-left:4px }
+  .no { font-size:13px }
+  .tea { padding-top:0; max-width:8em; font-size:16px; line-height:20px; letter-spacing:0 }
+  .tag span { top:0 }
+  .tag { font-size:15px; gap:2px }
+  .card { height:128px; padding:0 14px }
+  .card::before { display:none }
+  #selected { top:9px; font-size:12px; letter-spacing:0 }
+  .branch { width:105px; right:11px; top:2px }
+  #name,#name.long { top:34px; font-size:19px; line-height:28px; letter-spacing:0 }
+  #price { top:9px; right:136px; font-size:16px; line-height:20px }
+  .where { top:62px; gap:5px; line-height:20px; font-size:13px }
+  .where img { width:14px }
+  #note { top:84px; left:14px; width:calc(100% - 142px); height:32px; display:flex; align-items:center; padding:0; border:none; font-size:12px; line-height:16px; letter-spacing:0 }
+  #add { padding-left:2px; width:110px; height:36px; right:12px; left:auto; bottom:15px; font-size:14px; letter-spacing:0; gap:7px }
+  #position { padding:10px 12px; margin:12px 0 16px; height:100px; display:block }
+  .edit { width:100%; height:34px }
+  label { letter-spacing:0 }
+  .edit label { width:112px; font-size:14px }
+  input { height:34px; width:54px; font-size:16px }
+  #apply { height:34px; width:66px; margin-left:8px; font-size:14px; letter-spacing:0 }
+  #reset { height:34px; margin-left:18px; gap:7px; font-size:14px }
+  .readout { font-size:13px; padding:0; height:36px; margin-top:10px; border:0 }
+  .readout label { margin-left:7px }
+  .readout span { width:29px; margin:4px 0 0 7px }
+  #y { width:84px; font-size:23px; line-height:36px }
+  #error { left:12px; top:86px; bottom:auto; font-size:12px; line-height:14px }
+}
+@media(max-width:375px) {
+  .row { grid-template-columns:36px 1fr 56px 4px 64px; padding-right:6px }
+  .tea { font-size:15px }
+  .edit label { width:94px }
+  #reset { margin-left:10px; gap:3px }
+  #apply { width:52px }
+  #name.long { font-size:15px }
+  .branch { width:98px }
+  .readout span { width:auto }
+}

@@ -1,0 +1,164 @@
+Node v22.22.3 darwin arm64 clean copy
+$ npm --version
+10.9.8
+exit=0
+$ npm ci
+
+added 3 packages in 191ms
+exit=0
+$ npx playwright install chromium
+exit=0
+$ npm run build
+
+> qishan-tea-menu@1.0.0 build
+> node tools/build.mjs
+
+dist/  静态构建完成
+exit=0
+$ npm test
+
+> qishan-tea-menu@1.0.0 test
+> node ../rubric/check.mjs full && node ../rubric/audit.mjs
+
+wide initial x=2 raw=140 DOM=140 PASS wide-initial.png
+wide pixels 1152000 MAE 0.16503 Δ>32 1796 AA 21758
+wide draft x=2 raw=140 DOM=140 PASS wide-draft.png
+wide apply x=5 raw=308 DOM=308 PASS wide-apply.png
+wide restored x=2 raw=140 DOM=140 PASS wide-restored.png
+wide reset-again x=2 raw=140 DOM=140 PASS wide-restored.png
+wide pick-1 x=1 raw=84 DOM=84 PASS wide-pick-1.png
+wide pick-7 x=7 raw=420 DOM=420 PASS wide-pick-7.png
+wide pick-3 x=3 raw=196 DOM=196 PASS wide-pick-3.png
+wide pick-4 x=4 raw=252 DOM=252 PASS wide-pick-4.png
+wide pick-6 x=6 raw=364 DOM=364 PASS wide-pick-6.png
+wide pick-2 x=2 raw=140 DOM=140 PASS wide-pick-2.png
+wide pick-5 x=5 raw=308 DOM=308 PASS wide-pick-5.png
+wide empty x=5 raw=308 DOM=308 PASS wide-empty.png
+wide space x=5 raw=308 DOM=308 PASS wide-empty.png
+wide low x=5 raw=308 DOM=308 PASS wide-low.png
+wide high x=5 raw=308 DOM=308 PASS wide-high.png
+wide fraction x=5 raw=308 DOM=308 PASS wide-fraction.png
+wide text x=5 raw=308 DOM=308 PASS wide-text.png
+wide sci x=5 raw=308 DOM=308 PASS wide-sci.png
+wide negative x=5 raw=308 DOM=308 PASS wide-negative.png
+wide enter x=2 raw=140 DOM=140 PASS wide-enter.png
+wide added x=2 raw=140 DOM=140 PASS wide-added.png
+wide twice x=5 raw=308 DOM=308 PASS wide-twice.png
+wide clear x=2 raw=140 DOM=140 PASS wide-clear.png
+wide rapid x=5 raw=308 DOM=308 PASS wide-rapid.png
+wide stable x=2 raw=140 DOM=140 PASS wide-stable.png
+wide clear-invalid x=2 raw=140 DOM=140 PASS wide-clear-invalid.png
+wide cold-1 x=2 raw=140 DOM=140 PASS wide-initial.png
+wide cold-2 x=5 raw=308 DOM=308 PASS wide-apply.png
+wide reset-custom x=5 raw=308 DOM=308 PASS wide-pick-5.png
+wide cold-3 x=2 raw=140 DOM=140 PASS wide-initial.png
+phone initial x=2 raw=140 DOM=140 PASS phone-initial.png
+phone pixels 329160 MAE 0.27678 Δ>32 1025 AA 15855
+phone draft x=2 raw=140 DOM=140 PASS phone-draft.png
+phone apply x=5 raw=308 DOM=308 PASS phone-apply.png
+phone restored x=2 raw=140 DOM=140 PASS phone-restored.png
+phone reset-again x=2 raw=140 DOM=140 PASS phone-reset-again.png
+phone pick-1 x=1 raw=84 DOM=84 PASS phone-pick-1.png
+phone pick-7 x=7 raw=420 DOM=420 PASS phone-pick-7.png
+phone pick-3 x=3 raw=196 DOM=196 PASS phone-pick-3.png
+phone pick-4 x=4 raw=252 DOM=252 PASS phone-pick-4.png
+phone pick-6 x=6 raw=364 DOM=364 PASS phone-pick-6.png
+phone pick-2 x=2 raw=140 DOM=140 PASS phone-reset-again.png
+phone pick-5 x=5 raw=308 DOM=308 PASS phone-pick-5.png
+phone empty x=5 raw=308 DOM=308 PASS phone-empty.png
+phone space x=5 raw=308 DOM=308 PASS phone-empty.png
+phone low x=5 raw=308 DOM=308 PASS phone-low.png
+phone high x=5 raw=308 DOM=308 PASS phone-high.png
+phone fraction x=5 raw=308 DOM=308 PASS phone-fraction.png
+phone text x=5 raw=308 DOM=308 PASS phone-text.png
+phone sci x=5 raw=308 DOM=308 PASS phone-sci.png
+phone negative x=5 raw=308 DOM=308 PASS phone-negative.png
+phone enter x=2 raw=140 DOM=140 PASS phone-enter.png
+phone added x=2 raw=140 DOM=140 PASS phone-added.png
+phone twice x=5 raw=308 DOM=308 PASS phone-twice.png
+phone clear x=2 raw=140 DOM=140 PASS phone-clear.png
+phone rapid x=5 raw=308 DOM=308 PASS phone-rapid.png
+phone stable x=2 raw=140 DOM=140 PASS phone-stable.png
+phone clear-invalid x=2 raw=140 DOM=140 PASS phone-clear.png
+phone cold-1 x=2 raw=140 DOM=140 PASS phone-initial.png
+phone cold-2 x=5 raw=308 DOM=308 PASS phone-apply.png
+phone reset-custom x=5 raw=308 DOM=308 PASS phone-pick-5.png
+phone cold-3 x=2 raw=140 DOM=140 PASS phone-initial.png
+full PASS 84
+AUDIT PASS 来源 SHA-256 全部吻合，依赖 3，上游通知及许可证 13 + 字体 2，RGBA 73，热图 2，记录 84，反例 2
+exit=0
+$ npm run replay
+
+> qishan-tea-menu@1.0.0 replay
+> node ../rubric/check.mjs replay
+
+wide initial x=2 raw=140 DOM=140 PASS wide-initial.png
+wide apply x=5 raw=308 DOM=308 PASS wide-apply.png
+wide restored x=2 raw=140 DOM=140 PASS wide-restored.png
+wide cold-1 x=2 raw=140 DOM=140 PASS wide-initial.png
+wide cold-2 x=5 raw=308 DOM=308 PASS wide-apply.png
+wide cold-3 x=2 raw=140 DOM=140 PASS wide-initial.png
+phone initial x=2 raw=140 DOM=140 PASS phone-initial.png
+phone apply x=5 raw=308 DOM=308 PASS phone-apply.png
+phone restored x=2 raw=140 DOM=140 PASS phone-restored.png
+phone cold-1 x=2 raw=140 DOM=140 PASS phone-initial.png
+phone cold-2 x=5 raw=308 DOM=308 PASS phone-apply.png
+phone cold-3 x=2 raw=140 DOM=140 PASS phone-initial.png
+replay PASS 12
+exit=0
+$ npm run fault
+
+> qishan-tea-menu@1.0.0 fault
+> node ../rubric/check.mjs fault
+
+wide initial x=2 raw=140 DOM=140 PASS wide-initial.png
+FAIL wide apply 价签中心纵坐标 #y[data-raw] 期望 308 实测 140
+exit=1 预期拒绝
+$ npm run fault:tag
+
+> qishan-tea-menu@1.0.0 fault:tag
+> node ../rubric/check.mjs fault-tag
+
+wide initial x=2 raw=140 DOM=140 PASS wide-initial.png
+FAIL wide apply 选中价签 .tag 期望 5 实测 2，中心期望 308 实测 140
+
+2 !== 5
+
+exit=1 预期拒绝
+$ node ../rubric/smoke.mjs
+Chromium 160.0.8195.19 DPR 1
+PORT=0 npm run preview http://127.0.0.1:60396/
+GET / 200
+GET /case.json 200
+GET /tea.css 200
+GET /tea.js 200
+GET /assets/camellia.svg 200
+GET /assets/serif-han.woff2 200
+wide x=5 [1280,900,1,308,"福建 · 南平"] PASS
+phone x=5 [390,844,1,308,"福建 · 南平"] PASS
+PORT=0 npm run dev http://127.0.0.1:60417/
+GET / 200
+GET /case.json 200
+GET /tea.css 200
+GET /tea.js 200
+GET /assets/camellia.svg 200
+GET /assets/serif-han.woff2 200
+wide x=5 [1280,900,1,308,"福建 · 南平"] PASS
+phone x=5 [390,844,1,308,"福建 · 南平"] PASS
+exit=0
+$ npm run audit:files
+
+> qishan-tea-menu@1.0.0 audit:files
+> node ../rubric/audit.mjs
+
+AUDIT PASS 来源 SHA-256 全部吻合，依赖 3，上游通知及许可证 13 + 字体 2，RGBA 73，热图 2，记录 84，反例 2
+exit=0
+缺证反例，在临时副本移走 phone-heat.png
+$ npm run audit:files
+
+> qishan-tea-menu@1.0.0 audit:files
+> node ../rubric/audit.mjs
+
+AUDIT FAIL 缺失 rubric/evidence/phone-heat.png
+exit=1 预期拒绝
+VERIFY PASS

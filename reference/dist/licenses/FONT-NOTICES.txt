@@ -1,0 +1,24 @@
+栖山茶舍本地字体子集 / Font notices
+
+Noto Serif SC 600 normal, Chinese Simplified and Latin
+Font name record 0
+(c) 2017-2024 Adobe (http://www.adobe.com/).
+Font name record 5
+Version 2.003-H1;hotconv 1.1.1;makeotfexe 2.6.0
+Fontsource package @fontsource/noto-serif-sc 6.0.0
+Original package license and notice, including Copyright 2012 Google Inc.,
+are reproduced unmodified in serif-OFL.txt.
+Modified subset families Qishan serif han and Qishan serif latin.
+
+Noto Sans SC 400 normal, Chinese Simplified and Latin
+Font name record 0
+(c) 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
+Font name record 5
+Version 2.004-H2;hotconv 1.0.118;makeotfexe 2.5.65603
+Fontsource package @fontsource/noto-sans-sc 6.0.0
+Original package license and notice are reproduced unmodified in sans-OFL.txt.
+Modified subset families Qishan sans han and Qishan sans latin.
+
+Both subsets remain licensed under SIL Open Font License 1.1.
+Changes consist of glyph subsetting and renaming. Keep both copyright
+statements and the applicable complete license text with redistributions.

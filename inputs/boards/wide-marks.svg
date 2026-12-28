@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 900" width="1280" height="900">
+<style>@font-face{font-family:serifhan;src:url('../assets/serif-han.woff2');font-weight:600;ascent-override:90%;descent-override:10%;line-gap-override:0%}
+@font-face{font-family:seriflatin;src:url('../assets/serif-latin.woff2');font-weight:600;ascent-override:90%;descent-override:10%;line-gap-override:0%}
+@font-face{font-family:sanshan;src:url('../assets/sans-han.woff2');font-weight:400;ascent-override:90%;descent-override:10%;line-gap-override:0%}
+@font-face{font-family:sanslatin;src:url('../assets/sans-latin.woff2');font-weight:400;ascent-override:90%;descent-override:10%;line-gap-override:0%}</style>
+<image href="wide.png" width="1280" height="900"/><g id="dimensions">
+<rect x="100.5" y="258.5" width="653" height="447" fill="none" rx="0" stroke="#ab4935"/>
+<rect x="100" y="258" width="94" height="21" fill="#963d30" rx="0" />
+<text x="103" y="273" font-size="12" font-family="sanslatin,sanshan" font-weight="400" letter-spacing="0" text-anchor="start" fill="#fffdf5">O (100, 258)</text>
+<rect x="782.5" y="258.5" width="397" height="447" fill="none" rx="0" stroke="#ab4935"/>
+<rect x="782" y="258" width="86" height="21" fill="#963d30" rx="0" />
+<text x="785" y="273" font-size="12" font-family="sanslatin,sanshan" font-weight="400" letter-spacing="0" text-anchor="start" fill="#fffdf5">398 × 448</text>
+<rect x="100.5" y="734.5" width="1079" height="87" fill="none" rx="0" stroke="#ab4935"/>
+<rect x="100" y="734" width="65" height="21" fill="#963d30" rx="0" />
+<text x="103" y="749" font-size="12" font-family="sanslatin,sanshan" font-weight="400" letter-spacing="0" text-anchor="start" fill="#fffdf5">Y = 734</text>
+<rect x="100.5" y="120.5" width="263" height="61" fill="none" rx="0" stroke="#ab4935"/>
+<rect x="100" y="99" width="74" height="21" fill="#963d30" rx="0" />
+<text x="103" y="114" font-size="12" font-family="sanslatin,sanshan" font-weight="400" letter-spacing="0" text-anchor="start" fill="#fffdf5">264 × 62</text>
+<rect x="330" y="258" width="85" height="21" fill="#963d30" rx="0" />
+<text x="333" y="273" font-size="12" font-family="sanslatin,sanshan" font-weight="400" letter-spacing="0" text-anchor="start" fill="#fffdf5">654 × 448</text>
+<rect x="702" y="258" width="52" height="21" fill="#963d30" rx="0" />
+<text x="705" y="273" font-size="12" font-family="sanslatin,sanshan" font-weight="400" letter-spacing="0" text-anchor="start" fill="#fffdf5">56 px</text>
+<rect x="642.5" y="325.5" width="87" height="33" fill="none" rx="0" stroke="#ab4935"/>
+<rect x="500" y="318" width="76" height="21" fill="#963d30" rx="0" />
+<text x="503" y="333" font-size="12" font-family="sanslatin,sanshan" font-weight="400" letter-spacing="0" text-anchor="start" fill="#fffdf5">88 × 34</text>
+<rect x="100" y="342" width="654" height="1" fill="#ab4935" rx="0" />
+<rect x="100" y="342" width="48" height="21" fill="#963d30" rx="0" />
+<text x="103" y="357" font-size="12" font-family="sanslatin,sanshan" font-weight="400" letter-spacing="0" text-anchor="start" fill="#fffdf5">84 px</text>
+<rect x="100" y="313" width="654" height="1" fill="#ab4935" rx="0" />
+<rect x="100" y="369" width="654" height="1" fill="#ab4935" rx="0" />
+<rect x="100" y="425" width="654" height="1" fill="#ab4935" rx="0" />
+<rect x="100" y="481" width="654" height="1" fill="#ab4935" rx="0" />
+<rect x="100" y="537" width="654" height="1" fill="#ab4935" rx="0" />
+<rect x="100" y="593" width="654" height="1" fill="#ab4935" rx="0" />
+<rect x="100" y="649" width="654" height="1" fill="#ab4935" rx="0" />
+</g>
+</svg>

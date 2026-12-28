@@ -1,0 +1,36 @@
+New directory, no dist or node_modules
+$ node -v
+v22.22.3
+$ npm -v
+10.9.8
+$ npm ci
+
+added 3 packages in 158ms
+$ npx playwright install chromium
+$ npm run build
+
+> qishan-tea-menu@1.0.0 build
+> node tools/build.mjs
+
+dist/  静态构建完成
+$ node ../rubric/smoke.mjs
+Chromium 160.0.8195.19 DPR 1
+PORT=0 npm run preview http://127.0.0.1:59803/
+GET / 200
+GET /case.json 200
+GET /tea.css 200
+GET /tea.js 200
+GET /assets/camellia.svg 200
+GET /assets/serif-han.woff2 200
+wide x=5 [1280,900,1,308,"福建 · 南平"] PASS
+phone x=5 [390,844,1,308,"福建 · 南平"] PASS
+PORT=0 npm run dev http://127.0.0.1:59820/
+GET / 200
+GET /case.json 200
+GET /tea.css 200
+GET /tea.js 200
+GET /assets/camellia.svg 200
+GET /assets/serif-han.woff2 200
+wide x=5 [1280,900,1,308,"福建 · 南平"] PASS
+phone x=5 [390,844,1,308,"福建 · 南平"] PASS
+exit=0

@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 900" width="1280" height="900">
+<style>@font-face{font-family:serifhan;src:url('../assets/serif-han.woff2');font-weight:600;ascent-override:90%;descent-override:10%;line-gap-override:0%}
+@font-face{font-family:seriflatin;src:url('../assets/serif-latin.woff2');font-weight:600;ascent-override:90%;descent-override:10%;line-gap-override:0%}
+@font-face{font-family:sanshan;src:url('../assets/sans-han.woff2');font-weight:400;ascent-override:90%;descent-override:10%;line-gap-override:0%}
+@font-face{font-family:sanslatin;src:url('../assets/sans-latin.woff2');font-weight:400;ascent-override:90%;descent-override:10%;line-gap-override:0%}</style>
+<g id="paper">
+<rect x="0" y="0" width="1280" height="900" fill="#f6f3e9" rx="0" />
+</g>
+<g id="identity">
+<rect x="1157" y="31" width="22" height="22" fill="#183f35" rx="12" />
+<image x="100" y="24" width="36" height="36" href="../assets/ridge.svg"/>
+<text x="148" y="42" font-size="20" font-family="seriflatin,serifhan" font-weight="600" letter-spacing="3" text-anchor="start" fill="#183f35">栖山茶舍</text>
+<text x="149" y="61" font-size="9" font-family="sanslatin,sanshan" font-weight="400" letter-spacing="1.45" text-anchor="start" fill="#53675a">QISHAN TEA HOUSE</text>
+<image x="1082" y="32" width="20" height="20" href="../assets/basket.svg"/>
+<text x="1111" y="48" font-size="15" font-family="sanslatin,sanshan" font-weight="400" letter-spacing="1" text-anchor="start" fill="#183f35">茶篮</text>
+<text x="1168" y="47" font-size="12" font-family="sanslatin,sanshan" font-weight="400" letter-spacing="0" text-anchor="middle" fill="#fffdf5">0</text>
+<rect x="100" y="84" width="1080" height="1" fill="#cfcab6" rx="0" />
+</g>
+<g id="intro">
+<image x="460" y="80" width="720" height="178" href="../assets/landscape.svg"/>
+<text x="100" y="170" font-size="48" font-family="seriflatin,serifhan" font-weight="600" letter-spacing="5" text-anchor="start" fill="#183f35">山中茶单</text>
+<image x="327" y="132" width="26" height="38" href="../assets/seal.svg"/>
+<rect x="101" y="207" width="36" height="1" fill="#8d6739" rx="0" />
+<text x="151" y="213" font-size="15" font-family="sanslatin,sanshan" font-weight="400" letter-spacing="2" text-anchor="start" fill="#53675a">一席一壶，循香择饮。</text>
+</g>
+<g id="list">
+<g id="head">
+<rect x="100" y="258" width="654" height="1" fill="#183f35" rx="0" />
+<rect x="100" y="313" width="654" height="1" fill="#cfcab6" rx="0" />
+<text x="140" y="291" font-size="13" font-family="sanslatin,sanshan" font-weight="400" letter-spacing="0" text-anchor="middle" fill="#53675a">序</text>
+<text x="188" y="291" font-size="13" font-family="sanslatin,sanshan" font-weight="400" letter-spacing="1" text-anchor="start" fill="#53675a">茶名</text>
+<text x="450" y="291" font-size="13" font-family="sanslatin,sanshan" font-weight="400" letter-spacing="1" text-anchor="middle" fill="#53675a">茶类</text>
+<text x="686" y="291" font-size="13" font-family="sanslatin,sanshan" font-weight="400" letter-spacing="0" text-anchor="middle" fill="#53675a">壶价 / 元</text>
+</g>
+<g id="tea-1">
+<text x="140" y="348" font-size="15" font-family="seriflatin,serifhan" font-weight="600" letter-spacing="0" text-anchor="middle" fill="#8d6739">01</text>
+<text x="188" y="350" font-size="19" font-family="seriflatin,serifhan" font-weight="600" letter-spacing="1" text-anchor="start" fill="#183f35">洞庭碧螺春</text>
+<text x="450" y="348" font-size="14" font-family="sanslatin,sanshan" font-weight="400" letter-spacing="0" text-anchor="middle" fill="#53675a">绿茶</text>
+<path d="M495 342.5h115" stroke="#bcb7a1" stroke-dasharray="2 4"/><rect x="642.5" y="325.5" width="87" height="33" fill="none" rx="3" stroke="#b4b7a0"/>
+<text x="686" y="349" font-size="17" font-family="seriflatin,serifhan" font-weight="600" letter-spacing="0" text-anchor="middle" fill="#183f35">¥ 36</text>
+<rect x="100" y="369" width="654" height="1" fill="#cfcab6" rx="0" />
+</g>
+<g id="tea-2">
+<rect x="100" y="370" width="654" height="56" fill="#e1eadc" rx="0" />
+<rect x="100" y="370" width="3" height="56" fill="#183f35" rx="0" />
+<text x="140" y="404" font-size="15" font-family="seriflatin,serifhan" font-weight="600" letter-spacing="0" text-anchor="middle" fill="#183f35">02</text>
+<text x="188" y="406" font-size="19" font-family="seriflatin,serifhan" font-weight="600" letter-spacing="1" text-anchor="start" fill="#183f35">西湖龙井</text>
+<text x="450" y="404" font-size="14" font-family="sanslatin,sanshan" font-weight="400" letter-spacing="0" text-anchor="middle" fill="#53675a">绿茶</text>
+<path d="M495 398.5h115" stroke="#bcb7a1" stroke-dasharray="2 4"/><rect x="642" y="381" width="88" height="34" fill="#183f35" rx="3" />
+<image x="655" y="391" width="14" height="14" href="../assets/tick.svg"/>
+<text x="696" y="405" font-size="17" font-family="seriflatin,serifhan" font-weight="600" letter-spacing="0" text-anchor="middle" fill="#fffdf5">¥ 38</text>
+<rect x="100" y="425" width="654" height="1" fill="#cfcab6" rx="0" />
+</g>
+<g id="tea-3">
+<text x="140" y="460" font-size="15" font-family="seriflatin,serifhan" font-weight="600" letter-spacing="0" text-anchor="middle" fill="#8d6739">03</text>
+<text x="188" y="462" font-size="19" font-family="seriflatin,serifhan" font-weight="600" letter-spacing="1" text-anchor="start" fill="#183f35">白毫银针</text>
+<text x="450" y="460" font-size="14" font-family="sanslatin,sanshan" font-weight="400" letter-spacing="0" text-anchor="middle" fill="#53675a">白茶</text>
+<path d="M495 454.5h115" stroke="#bcb7a1" stroke-dasharray="2 4"/><rect x="642.5" y="437.5" width="87" height="33" fill="none" rx="3" stroke="#b4b7a0"/>
+<text x="686" y="461" font-size="17" font-family="seriflatin,serifhan" font-weight="600" letter-spacing="0" text-anchor="middle" fill="#183f35">¥ 46</text>
+<rect x="100" y="481" width="654" height="1" fill="#cfcab6" rx="0" />
+</g>
+<g id="tea-4">
+<text x="140" y="516" font-size="15" font-family="seriflatin,serifhan" font-weight="600" letter-spacing="0" text-anchor="middle" fill="#8d6739">04</text>
+<text x="188" y="518" font-size="19" font-family="seriflatin,serifhan" font-weight="600" letter-spacing="1" text-anchor="start" fill="#183f35">安溪铁观音</text>
+<text x="450" y="516" font-size="14" font-family="sanslatin,sanshan" font-weight="400" letter-spacing="0" text-anchor="middle" fill="#53675a">乌龙茶</text>
+<path d="M495 510.5h115" stroke="#bcb7a1" stroke-dasharray="2 4"/><rect x="642.5" y="493.5" width="87" height="33" fill="none" rx="3" stroke="#b4b7a0"/>
+<text x="686" y="517" font-size="17" font-family="seriflatin,serifhan" font-weight="600" letter-spacing="0" text-anchor="middle" fill="#183f35">¥ 42</text>
+<rect x="100" y="537" width="654" height="1" fill="#cfcab6" rx="0" />
+</g>
+<g id="tea-5">
+<text x="140" y="572" font-size="15" font-family="seriflatin,serifhan" font-weight="600" letter-spacing="0" text-anchor="middle" fill="#8d6739">05</text>
+<text x="188" y="574" font-size="19" font-family="seriflatin,serifhan" font-weight="600" letter-spacing="1" text-anchor="start" fill="#183f35">武夷山慧苑坑老枞水仙</text>
+<text x="450" y="572" font-size="14" font-family="sanslatin,sanshan" font-weight="400" letter-spacing="0" text-anchor="middle" fill="#53675a">乌龙茶</text>
+<path d="M495 566.5h115" stroke="#bcb7a1" stroke-dasharray="2 4"/><rect x="642.5" y="549.5" width="87" height="33" fill="none" rx="3" stroke="#b4b7a0"/>
+<text x="686" y="573" font-size="17" font-family="seriflatin,serifhan" font-weight="600" letter-spacing="0" text-anchor="middle" fill="#183f35">¥ 58</text>
+<rect x="100" y="593" width="654" height="1" fill="#cfcab6" rx="0" />
+</g>
+<g id="tea-6">
+<text x="140" y="628" font-size="15" font-family="seriflatin,serifhan" font-weight="600" letter-spacing="0" text-anchor="middle" fill="#8d6739">06</text>
+<text x="188" y="630" font-size="19" font-family="seriflatin,serifhan" font-weight="600" letter-spacing="1" text-anchor="start" fill="#183f35">祁门红茶</text>
+<text x="450" y="628" font-size="14" font-family="sanslatin,sanshan" font-weight="400" letter-spacing="0" text-anchor="middle" fill="#53675a">红茶</text>
+<path d="M495 622.5h115" stroke="#bcb7a1" stroke-dasharray="2 4"/><rect x="642.5" y="605.5" width="87" height="33" fill="none" rx="3" stroke="#b4b7a0"/>
+<text x="686" y="629" font-size="17" font-family="seriflatin,serifhan" font-weight="600" letter-spacing="0" text-anchor="middle" fill="#183f35">¥ 32</text>
+<rect x="100" y="649" width="654" height="1" fill="#cfcab6" rx="0" />
+</g>
+<g id="tea-7">
+<text x="140" y="684" font-size="15" font-family="seriflatin,serifhan" font-weight="600" letter-spacing="0" text-anchor="middle" fill="#8d6739">07</text>
+<text x="188" y="686" font-size="19" font-family="seriflatin,serifhan" font-weight="600" letter-spacing="1" text-anchor="start" fill="#183f35">陈年普洱</text>
+<text x="450" y="684" font-size="14" font-family="sanslatin,sanshan" font-weight="400" letter-spacing="0" text-anchor="middle" fill="#53675a">黑茶</text>
+<path d="M495 678.5h115" stroke="#bcb7a1" stroke-dasharray="2 4"/><rect x="642.5" y="661.5" width="87" height="33" fill="none" rx="3" stroke="#b4b7a0"/>
+<text x="686" y="685" font-size="17" font-family="seriflatin,serifhan" font-weight="600" letter-spacing="0" text-anchor="middle" fill="#183f35">¥ 48</text>
+<rect x="100" y="705" width="654" height="1" fill="#183f35" rx="0" />
+</g>
+</g>
+<g id="selection">
+<rect x="782" y="258" width="398" height="448" fill="#194337" rx="0" />
+<rect x="791.5" y="267.5" width="379" height="429" fill="none" rx="0" stroke="#577361"/>
+<text x="814" y="304" font-size="14" font-family="sanslatin,sanshan" font-weight="400" letter-spacing="1" text-anchor="start" fill="#efdeb5">已选  /  02</text>
+<image x="862" y="272" width="285" height="195.7" href="../assets/camellia.svg"/>
+<text x="814" y="509" font-size="30" font-family="seriflatin,serifhan" font-weight="600" letter-spacing="2" text-anchor="start" fill="#fffdf5">西湖龙井</text>
+<text x="1148" y="507" font-size="24" font-family="seriflatin,serifhan" font-weight="600" letter-spacing="0" text-anchor="end" fill="#efdeb5">¥ 38</text>
+<image x="814" y="528" width="16" height="16" href="../assets/pin.svg"/>
+<text x="838" y="542" font-size="15" font-family="sanslatin,sanshan" font-weight="400" letter-spacing="0" text-anchor="start" fill="#efdeb5">浙江 · 杭州</text>
+<rect x="814" y="560" width="334" height="1" fill="#537161" rx="0" />
+<text x="814" y="594" font-size="15" font-family="sanslatin,sanshan" font-weight="400" letter-spacing="1" text-anchor="start" fill="#fffdf5">嫩栗香清雅，入口鲜醇，回甘绵长。</text>
+<rect x="814" y="628" width="334" height="46" fill="#efdeb5" rx="3" />
+<image x="935" y="643" width="16" height="16" href="../assets/plus.svg"/>
+<text x="963" y="657" font-size="16" font-family="sanslatin,sanshan" font-weight="400" letter-spacing="2" text-anchor="start" fill="#183f35">加入茶篮</text>
+</g>
+<g id="position">
+<rect x="100" y="734" width="1080" height="88" fill="#eee9db" rx="0" />
+<text x="132" y="784" font-size="16" font-family="sanslatin,sanshan" font-weight="400" letter-spacing="1" text-anchor="start" fill="#183f35">选中条目序号</text>
+<rect x="274.5" y="758.5" width="71" height="39" fill="#fffdf5" rx="3" stroke="#b4b7a0"/>
+<text x="310" y="785" font-size="18" font-family="sanslatin,sanshan" font-weight="400" letter-spacing="0" text-anchor="middle" fill="#183f35">2</text>
+<rect x="358" y="758" width="86" height="40" fill="#183f35" rx="3" />
+<text x="401" y="784" font-size="15" font-family="sanslatin,sanshan" font-weight="400" letter-spacing="2" text-anchor="middle" fill="#fffdf5">确认</text>
+<image x="471" y="769" width="18" height="18" href="../assets/reset.svg"/>
+<text x="498" y="784" font-size="15" font-family="sanslatin,sanshan" font-weight="400" letter-spacing="0" text-anchor="start" fill="#183f35">重置</text>
+<rect x="692" y="758" width="1" height="40" fill="#cfcab6" rx="0" />
+<image x="738" y="768" width="20" height="20" href="../assets/target.svg"/>
+<text x="772" y="784" font-size="16" font-family="sanslatin,sanshan" font-weight="400" letter-spacing="1" text-anchor="start" fill="#53675a">价签中心纵坐标</text>
+<text x="1068" y="790" font-size="30" font-family="seriflatin,serifhan" font-weight="600" letter-spacing="0" text-anchor="end" fill="#183f35">140</text>
+<text x="1079" y="787" font-size="16" font-family="sanslatin,sanshan" font-weight="400" letter-spacing="0" text-anchor="start" fill="#53675a">px</text>
+</g>
+<g id="origin">
+<rect x="497" y="864" width="60" height="1" fill="#cfcab6" rx="0" />
+<text x="640" y="869" font-size="12" font-family="sanslatin,sanshan" font-weight="400" letter-spacing="1" text-anchor="middle" fill="#53675a">原点  ·  茶目表左上角</text>
+<rect x="723" y="864" width="60" height="1" fill="#cfcab6" rx="0" />
+</g>
+</svg>
